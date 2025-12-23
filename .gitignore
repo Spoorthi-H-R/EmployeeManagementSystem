@@ -1,0 +1,16 @@
+# Ignore Visual Studio files
+.vs/
+*.user
+*.suo
+*.log
+*.cache
+
+# Ignore build folders
+bin/
+obj/
+
+# Ignore local config
+appsettings.Development.json
+
+# Ignore database files
+*.db
